@@ -1,4 +1,6 @@
 # Automated Student Result Management & Performance Analytics System (Group G11)
+Mayuri Vhanmane FM1214
+Amarja Jagtap FM1123
 
 A menu-driven Python 3 command-line application for processing bulk student marks (CSV/Excel), validating records with regular expressions, computing subject grades, SGPA, CGPA, class statistics, at-risk student flags, Matplotlib charts, and individual report cards.
 
@@ -7,7 +9,7 @@ A menu-driven Python 3 command-line application for processing bulk student mark
 ## Project Structure
 
 ```text
-mayuri python project/
+python project/
 ├── main.py                    # Menu-driven CLI and full pipeline runner
 ├── dashboard.py               # Interactive Streamlit Python dashboard
 ├── data_loader.py             # Load .csv and .xlsx files safely (Mobile as text)
